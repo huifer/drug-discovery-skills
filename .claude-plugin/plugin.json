@@ -1,0 +1,51 @@
+{
+  "name": "drug-discovery-intelligence",
+  "version": "1.0.0",
+  "description": "Pharmaceutical R&D intelligence skills for target analysis, competitive landscape, clinical trials, and market research",
+  "author": "Drug Discovery Team",
+  "license": "MIT",
+  "skills": [
+    {
+      "name": "target-profile",
+      "description": "Generate comprehensive target dossier with druggability and competitive analysis",
+      "category": "Target Analysis",
+      "entry": "skills/target-profile/SKILL.md"
+    },
+    {
+      "name": "competitor-analysis",
+      "description": "Full competitive intelligence including pipeline, clinical data, and patents",
+      "category": "Competitive Intelligence",
+      "entry": "skills/competitor-analysis/SKILL.md"
+    },
+    {
+      "name": "literature-review",
+      "description": "Automated literature search and review with summarization",
+      "category": "Literature & Intelligence",
+      "entry": "skills/literature-review/SKILL.md"
+    },
+    {
+      "name": "clinical-intelligence",
+      "description": "Clinical trials data analysis and competitive tracking",
+      "category": "Clinical Analysis",
+      "entry": "skills/clinical-intelligence/SKILL.md"
+    },
+    {
+      "name": "patent-analysis",
+      "description": "Patent landscape analysis and FTO assessment",
+      "category": "Intellectual Property",
+      "entry": "skills/patent-analysis/SKILL.md"
+    },
+    {
+      "name": "market-analysis",
+      "description": "Epidemiology, market sizing, and commercial assessment",
+      "category": "Market & Commercial",
+      "entry": "skills/market-analysis/SKILL.md"
+    },
+    {
+      "name": "report-generator",
+      "description": "Generate formatted reports from collected intelligence",
+      "category": "Reporting",
+      "entry": "skills/report-generator/SKILL.md"
+    }
+  ]
+}

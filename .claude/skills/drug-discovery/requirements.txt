@@ -1,0 +1,13 @@
+# Drug Discovery Skills - Python Requirements
+
+# Core dependencies
+requests>=2.31.0
+pandas>=2.0.0
+
+# Optional: For report generation
+# jinja2>=3.1.0
+# weasyprint>=60.0
+# python-pptx>=0.6.0
+
+# Optional: For chemical structure handling
+# rdkit>=2023.0

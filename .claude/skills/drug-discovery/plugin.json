@@ -1,0 +1,282 @@
+{
+  "name": "drug-discovery",
+  "version": "1.0.0",
+  "description": "Comprehensive drug discovery and competitive intelligence skills for Claude",
+  "author": "Drug Discovery Team",
+  "license": "MIT",
+  "homepage": "https://github.com/your-org/drug-discovery-skills",
+
+  "categories": [
+    "Target Analysis",
+    "Competitive Intelligence",
+    "Compound Analysis",
+    "Literature Review",
+    "Clinical Intelligence",
+    "Market Analysis",
+    "Patent Analysis",
+    "ADMET Prediction",
+    "Report Generation"
+  ],
+
+  "skills": [
+    {
+      "name": "target-profile",
+      "description": "Generate comprehensive target profiles with druggability, disease associations, pathway context, and competitive landscape",
+      "category": "Target Analysis",
+      "entry": "drug-discovery/target-profile/SKILL.md",
+      "commands": ["/target", "/t", "/target-profile"],
+      "aliases": ["dossier", "target-analysis"]
+    },
+    {
+      "name": "target-validation",
+      "description": "Assess target druggability, disease association strength, and validation evidence",
+      "category": "Target Analysis",
+      "entry": "drug-discovery/target-validation/SKILL.md",
+      "commands": ["/target-validate", "/tv"],
+      "status": "planned"
+    },
+    {
+      "name": "target-safety",
+      "description": "Evaluate target safety including known toxicities and off-target concerns",
+      "category": "Target Analysis",
+      "entry": "drug-discovery/target-safety/SKILL.md",
+      "commands": ["/target-safety", "/ts"],
+      "status": "planned"
+    },
+    {
+      "name": "target-competition",
+      "description": "Analyze target competitive landscape and existing drugs",
+      "category": "Target Analysis",
+      "entry": "drug-discovery/target-competition/SKILL.md",
+      "commands": ["/target-compete", "/tc"],
+      "status": "planned"
+    },
+    {
+      "name": "competitor-landscape",
+      "description": "Analyze competitive landscape including approved drugs, pipeline, and company portfolios",
+      "category": "Competitive Intelligence",
+      "entry": "drug-discovery/competitor-landscape/SKILL.md",
+      "commands": ["/competitor", "/comp", "/competitor-landscape"],
+      "aliases": ["competitive-intelligence", "market-landscape"]
+    },
+    {
+      "name": "pipeline-tracker",
+      "description": "Track global drug development pipeline by disease, target, or mechanism",
+      "category": "Competitive Intelligence",
+      "entry": "drug-discovery/pipeline-tracker/SKILL.md",
+      "commands": ["/pipeline", "/pipe"],
+      "status": "planned"
+    },
+    {
+      "name": "clinical-intelligence",
+      "description": "Deep analysis of clinical trials including design, enrollment, outcomes, and competitive intelligence",
+      "category": "Clinical Intelligence",
+      "entry": "drug-discovery/clinical-intelligence/SKILL.md",
+      "commands": ["/clinical", "/ct", "/clinical-intelligence", "/trial"],
+      "aliases": ["trial-analysis", "clinical-trial"],
+      "status": "active"
+    },
+    {
+      "name": "literature-search",
+      "description": "Comprehensive literature search with summarization, trend analysis, and key paper identification",
+      "category": "Literature & Intelligence",
+      "entry": "drug-discovery/literature-search/SKILL.md",
+      "commands": ["/pubmed", "/lit", "/literature-search"],
+      "aliases": ["literature-review", "pubmed-search"]
+    },
+    {
+      "name": "compound-profile",
+      "description": "Comprehensive compound profiles with structure, properties, bioactivity, and similarity analysis",
+      "category": "Compound Analysis",
+      "entry": "drug-discovery/compound-profile/SKILL.md",
+      "commands": ["/compound", "/cp", "/compound-profile"],
+      "aliases": ["molecule-profile", "chembl-lookup"],
+      "status": "active"
+    },
+    {
+      "name": "structure-search",
+      "description": "Structure-based similarity search and scaffold analysis",
+      "category": "Compound Analysis",
+      "entry": "drug-discovery/structure-search/SKILL.md",
+      "commands": ["/structure", "/struct"],
+      "status": "planned"
+    },
+    {
+      "name": "patent-search",
+      "description": "Comprehensive patent search with FTO analysis, claim review, and landscape mapping",
+      "category": "Patent Analysis",
+      "entry": "drug-discovery/patent-search/SKILL.md",
+      "commands": ["/patent", "/p", "/fto", "/patent-search"],
+      "aliases": ["ip-search", "freedom-to-operate"],
+      "status": "active"
+    },
+    {
+      "name": "market-analysis",
+      "description": "Epidemiology, market sizing, forecasting, and commercial opportunity assessment",
+      "category": "Market Analysis",
+      "entry": "drug-discovery/market-analysis/SKILL.md",
+      "commands": ["/market", "/epi", "/market-analysis", "/market-forecast"],
+      "aliases": ["market-sizing", "epidemiology", "commercial-assessment"],
+      "status": "active"
+    },
+    {
+      "name": "admet-prediction",
+      "description": "ADMET property prediction including PK, toxicity, and drug-likeness assessment",
+      "category": "DMPK",
+      "entry": "drug-discovery/admet-prediction/SKILL.md",
+      "commands": ["/admet", "/pk", "/tox", "/admet-prediction"],
+      "aliases": ["dmpk", "toxicity-screen", "drug-likeness"],
+      "status": "active"
+    },
+    {
+      "name": "virtual-screening",
+      "description": "Molecular docking and virtual screening for lead identification and binding affinity prediction",
+      "category": "Computational Chemistry",
+      "entry": "drug-discovery/virtual-screening/SKILL.md",
+      "commands": ["/dock", "/screen", "/virtual-screening", "/vs"],
+      "aliases": ["docking", "molecular-docking", "binding-affinity"],
+      "status": "active"
+    },
+    {
+      "name": "deal-tracker",
+      "description": "Track pharmaceutical M&A, licensing, and partnership deals with valuation analysis",
+      "category": "Business Intelligence",
+      "entry": "drug-discovery/deal-tracker/SKILL.md",
+      "commands": ["/deals", "/ma", "/partnership", "/licensing"],
+      "aliases": ["deal-tracking", "ma-tracking", "pharma-deals"],
+      "status": "active"
+    },
+    {
+      "name": "alert-system",
+      "description": "Automated monitoring and alerting for clinical, regulatory, scientific, and competitive events",
+      "category": "Intelligence",
+      "entry": "drug-discovery/alert-system/SKILL.md",
+      "commands": ["/alerts", "/monitor", "/alert-system"],
+      "aliases": ["event-monitoring", "competitive-alerts", "intelligence-feed"],
+      "status": "active"
+    },
+    {
+      "name": "report-generator",
+      "description": "Generate professional reports including dossiers, briefs, and decision analyses",
+      "category": "Report Generation",
+      "entry": "drug-discovery/report-generator/SKILL.md",
+      "commands": ["/dossier", "/brief", "/gng", "/report", "/r"],
+      "aliases": ["report-gen", "decision-report"]
+    }
+  ],
+
+  "databases": [
+    {
+      "name": "opentargets",
+      "type": "rest",
+      "endpoint": "https://api.opentargets.org/v3/platform",
+      "auth_required": false,
+      "rate_limit": "10 requests/second",
+      "docs": "https://platform.opentargets.org/documentation/api"
+    },
+    {
+      "name": "uniprot",
+      "type": "rest",
+      "endpoint": "https://rest.uniprot.org",
+      "auth_required": false,
+      "docs": "https://www.uniprot.org/help/api"
+    },
+    {
+      "name": "chembl",
+      "type": "rest",
+      "endpoint": "https://www.ebi.ac.uk/chembl/api/data",
+      "auth_required": false,
+      "docs": "https://www.ebi.ac.uk/chembl/api"
+    },
+    {
+      "name": "pubmed",
+      "type": "rest",
+      "endpoint": "https://eutils.ncbi.nlm.nih.gov/entrez/eutils",
+      "auth_required": false,
+      "api_key": "optional",
+      "docs": "https://www.ncbi.nlm.nih.gov/books/NBK25501/"
+    },
+    {
+      "name": "clinicaltrials",
+      "type": "rest",
+      "endpoint": "https://clinicaltrials.gov/api/query",
+      "auth_required": false,
+      "docs": "https://clinicaltrials.gov/api/v2/"
+    },
+    {
+      "name": "kegg",
+      "type": "rest",
+      "endpoint": "https://rest.kegg.jp",
+      "auth_required": false,
+      "docs": "https://www.kegg.jp/kegg/rest/keggapi.html"
+    },
+    {
+      "name": "reactome",
+      "type": "rest",
+      "endpoint": "https://reactome.org/ContentService",
+      "auth_required": false,
+      "docs": "https://reactome.org/dev/graph-database/RESTfulAPI"
+    },
+    {
+      "name": "biorxiv",
+      "type": "rest",
+      "endpoint": "https://api.biorxiv.org",
+      "auth_required": false,
+      "docs": "https://www.biorxiv.org/content/about-biorxiv"
+    }
+  ],
+
+  "templates": {
+    "target-dossier": "report-generator/templates/target-dossier.md",
+    "competitor-brief": "report-generator/templates/competitor-brief.md",
+    "go-no-go": "report-generator/templates/go-no-go.md",
+    "weekly-update": "report-generator/templates/weekly-update.md",
+    "project-overview": "report-generator/templates/project-overview.md"
+  },
+
+  "settings": {
+    "default_output_format": "markdown",
+    "max_results": 100,
+    "cache_duration": 3600,
+    "timeout": 30,
+    "parallel_requests": 5
+  },
+
+  "phase": "3-complete",
+  "last_updated": "2025-01-04",
+  "changelog": [
+    {
+      "version": "3.0.0",
+      "date": "2025-01-04",
+      "changes": [
+        "Phase 3 advanced features: virtual-screening, admet-prediction, deal-tracker, alert-system",
+        "virtual-screening skill with molecular docking and scoring functions",
+        "admet-prediction skill with comprehensive ADMET properties and toxicity alerts",
+        "deal-tracker skill with M&A, licensing, and partnership tracking",
+        "alert-system skill for automated monitoring and notifications"
+      ]
+    },
+    {
+      "version": "2.0.0",
+      "date": "2025-01-04",
+      "changes": [
+        "Phase 2 expansion: clinical-intelligence, compound-profile, patent-search, market-analysis",
+        "clinical-intelligence skill with ClinicalTrials.gov integration",
+        "compound-profile skill with ChEMBL and PubChem integration",
+        "patent-search skill with USPTO/EPO reference documentation",
+        "market-analysis skill with GBD/IHME epidemiology data"
+      ]
+    },
+    {
+      "version": "1.0.0",
+      "date": "2024-01-01",
+      "changes": [
+        "Initial release with Phase 1 MVP skills",
+        "target-profile skill with Open Targets integration",
+        "competitor-landscape skill with ChEMBL integration",
+        "literature-search skill with PubMed integration",
+        "report-generator skill with multiple output formats"
+      ]
+    }
+  ]
+}
