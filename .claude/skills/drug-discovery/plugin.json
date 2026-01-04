@@ -1,6 +1,6 @@
 {
   "name": "drug-discovery",
-  "version": "1.0.0",
+  "version": "4.0.0",
   "description": "Comprehensive drug discovery and competitive intelligence skills for Claude",
   "author": "Drug Discovery Team",
   "license": "MIT",
@@ -29,27 +29,30 @@
     },
     {
       "name": "target-validation",
-      "description": "Assess target druggability, disease association strength, and validation evidence",
+      "description": "Comprehensive target validation with 4-pillar framework (genetic, chemical, clinical, competition)",
       "category": "Target Analysis",
       "entry": "drug-discovery/target-validation/SKILL.md",
       "commands": ["/target-validate", "/tv"],
-      "status": "planned"
+      "aliases": ["validation", "target-assessment"],
+      "status": "active"
     },
     {
       "name": "target-safety",
-      "description": "Evaluate target safety including known toxicities and off-target concerns",
-      "category": "Target Analysis",
+      "description": "Target safety assessment including essentiality, knockout phenotypes, and toxicity risks",
+      "category": "Target Safety",
       "entry": "drug-discovery/target-safety/SKILL.md",
-      "commands": ["/target-safety", "/ts"],
-      "status": "planned"
+      "commands": ["/target-safety", "/ts", "/safety"],
+      "aliases": ["safety-assessment", "essentiality-check"],
+      "status": "active"
     },
     {
       "name": "target-competition",
-      "description": "Analyze target competitive landscape and existing drugs",
-      "category": "Target Analysis",
+      "description": "Competitive landscape analysis with market maturity index and differentiation opportunities",
+      "category": "Competitive Intelligence",
       "entry": "drug-discovery/target-competition/SKILL.md",
-      "commands": ["/target-compete", "/tc"],
-      "status": "planned"
+      "commands": ["/target-compete", "/tc", "/competition"],
+      "aliases": ["landscape", "competitive-intelligence"],
+      "status": "active"
     },
     {
       "name": "competitor-landscape",
@@ -61,11 +64,12 @@
     },
     {
       "name": "pipeline-tracker",
-      "description": "Track global drug development pipeline by disease, target, or mechanism",
+      "description": "Global drug development pipeline tracking by disease, target, mechanism, or company",
       "category": "Competitive Intelligence",
       "entry": "drug-discovery/pipeline-tracker/SKILL.md",
-      "commands": ["/pipeline", "/pipe"],
-      "status": "planned"
+      "commands": ["/pipeline", "/pipe", "/pipeline-tracker"],
+      "aliases": ["r-and-d-tracking", "development-pipeline"],
+      "status": "active"
     },
     {
       "name": "clinical-intelligence",
@@ -95,11 +99,12 @@
     },
     {
       "name": "structure-search",
-      "description": "Structure-based similarity search and scaffold analysis",
-      "category": "Compound Analysis",
+      "description": "Structure-based similarity search and scaffold analysis for lead hopping and chemical space exploration",
+      "category": "Computational Chemistry",
       "entry": "drug-discovery/structure-search/SKILL.md",
-      "commands": ["/structure", "/struct"],
-      "status": "planned"
+      "commands": ["/structure", "/struct", "/similarity", "/scaffold-hop"],
+      "aliases": ["similarity-search", "scaffold-analysis", "chemical-space"],
+      "status": "active"
     },
     {
       "name": "patent-search",
@@ -242,9 +247,21 @@
     "parallel_requests": 5
   },
 
-  "phase": "3-complete",
+  "phase": "4-complete",
   "last_updated": "2025-01-04",
   "changelog": [
+    {
+      "version": "4.0.0",
+      "date": "2025-01-04",
+      "changes": [
+        "Phase 4 target and pipeline analysis: target-validation, target-safety, target-competition, pipeline-tracker, structure-search",
+        "target-validation skill with 4-pillar framework (genetic, chemical, clinical, competition)",
+        "target-safety skill with essentiality analysis and knockout phenotype assessment",
+        "target-competition skill with market maturity index and differentiation opportunities",
+        "pipeline-tracker skill for global drug development pipeline tracking",
+        "structure-search skill with molecular fingerprints and scaffold hopping"
+      ]
+    },
     {
       "version": "3.0.0",
       "date": "2025-01-04",
